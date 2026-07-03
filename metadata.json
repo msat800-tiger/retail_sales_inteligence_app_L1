@@ -1,0 +1,6 @@
+{
+  "name": "Retail Sales Intelligence App",
+  "description": "An enterprise-grade retail sales intelligence dashboard featuring Excel data integration, advanced retail KPI calculations, responsive trend visualizers, region and store filtering, and automated Gemini AI executive consulting summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
